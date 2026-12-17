@@ -10,7 +10,7 @@ This repository contains the code and documentation for the project 'Beyond "Dir
 
 ## Base Prompt
 
-> Convert the document to plain text, as close to the original as possible (including typos, print errors, and original grammar and spelling). Do not add any formatting, markdown, or annotations.
+> Convert the document to plain text, verbatim (including typos, print errors, and original grammar and spelling). Do not add any formatting, markdown, or annotations.
 
 ## Models
 
